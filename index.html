@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manish | Profile Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="theme-buttons">
+            <button type="button" onclick="setLight()">☀️ Light</button>
+            <button type="button" onclick="setDark()">🌙 Dark</button>
+        </div>
+
+        <section class="card">
+            <img src="dark.jpg" class="avatar dark-avatar" alt="Manish's profile photo">
+            <img src="light.jpg" class="avatar light-avatar" alt="Manish's profile photo">
+
+            <h2>Manish 😊</h2>
+
+            <p class="bio">
+                Passionate web developer focused on creating modern, user-friendly,
+                and visually appealing digital experiences.
+                <a href="https://developer.mozilla.org/">HTML, CSS and JavaScript</a>.
+            </p>
+
+            <a class="contact" href="mailto:manish@example.com">
+                <img src="icons/email.png" alt="">
+                Get in touch
+            </a>
+
+            <div class="social-icons">
+                <a href="https://www.tiktok.com" aria-label="TikTok">
+                    <img src="icons/tiktok.png" alt="">
+                </a>
+                <a href="https://www.instagram.com" aria-label="Instagram">
+                    <img src="icons/instagram.png" alt="">
+                </a>
+                <a href="https://twitter.com" aria-label="Twitter">
+                    <img src="icons/twitter.png" alt="">
+                </a>
+                <a href="https://github.com" aria-label="Website">
+                    <img src="icons/globe.png" alt="">
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
